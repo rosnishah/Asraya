@@ -1,0 +1,73 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="book.css">
+    <link rel="stylesheet" href="finalLogin.html">
+    <title>Asraya-Booking</title>
+</head>
+<body>
+    <header>
+        <h2 class="logo">ASRAYA</h2>
+        <nav class="navigation">
+            <a href="final.html" target="_blank">Home</a>
+            <a href="final.html #about" target="_blank">About</a>
+            <a href="final.html #rooms">Rooms</a>
+            <a href="final.html #gallery">Gallery</a>
+            <a href="final.html #news">News</a>
+            <a href="final.html #footer">Contact</a>
+        </nav>
+    </header>
+
+
+<div class="container">
+    <h1 class="form-title">Reservation</h1>
+<div class="reserve" >
+<form action="final.html">
+    <div class="main-user-info">
+
+        <div class="user-input-box">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter Full Name" required>
+        </div>
+
+        <div class="user-input-box">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Email" required>
+        </div>
+
+        <div class="user-input-box">
+        <label for="phone">Phone No.:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Phone No." required>
+        </div>
+
+        <div class="user-input-box">
+        <label for="room-type">Room Type:</label>
+        <select name="room-type" id="room-type" required>
+            <option value="deluxe">Deluxe Room</option>
+            <option value="executive">Executive Suite</option>
+            <!--more rooms can be added-->
+        </select>
+        </div>
+
+        <div class="user-input-box">
+        <label for="check-in">Check-in Date:</label>
+        <input type="date" id="check-in" name="check-in" required>  
+        </div>
+
+        <div class="user-input-box">
+        <label for="check-out">Check-out Date:</label>
+        <input type="date" name="check-out" required>
+        </div>
+
+        <div class="form-submit-btn">
+            <input type="submit" value="Confirm Booking">
+        </div>
+
+        <button class="form-submit-btn"><a href="final.html">Cancel</a></button>
+        
+    </div>
+</form>
+</div>
+</body>
+</html>

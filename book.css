@@ -1,0 +1,175 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-attachment: fixed ;
+    background-image: url("bg3.png");
+    background-position: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 28px;
+    margin: 0 28px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: inset -2px 2px 2px whitesmoke;
+}
+      
+.form-title {
+    font-size: 26px;
+    font-weight: 600;
+    text-align: center;
+    padding-bottom: 6px;
+    color: whitesmoke;
+    text-shadow: 2px 2px 2px black;
+    border-bottom: solid 1px whitesmoke;
+}
+
+.main-user-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.user-input-box:nth-child(2n) {
+    justify-content: end;
+}
+
+.user-input-box {
+    display: flex;
+    flex-wrap: wrap;
+    width: 50%;
+    padding-bottom: 15px;
+}
+
+.user-input-box label {
+    width: 95%;
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    margin: 5px 0;
+}
+
+.user-input-box input , select {
+    height: 40px;
+    width: 95%;
+    border-radius: 7px;
+    outline: none;
+    border: 1px solid grey;
+    padding: 0 10px;
+}
+
+.form-submit-btn {
+    cursor: pointer;
+    margin-top: 40px;
+    width: 100%;
+}
+
+.form-submit-btn input, button {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    color: rgb(209, 209, 209);
+    background: rgba(63, 114, 76, 0.7);
+}
+
+.form-submit-btn input, button:hover {
+    background: rgba(56, 204, 93, 0.7);
+    color: rgb(255, 255, 255);
+}
+
+@media(max-width:600px) {
+    .container {
+        min-width: 280px;
+    }
+    .user-input-box {
+        margin-bottom: 12px;
+        width: 100%;
+    }
+    .user-input-box:nth-child(2n) {
+            justify-content: space-between;
+        }
+    .main-user-info {
+        max-height: 380px;
+        overflow: auto;
+    }
+    .main-user-info::-webkit-scrollbar {
+        width: 0;
+    }
+}
+/*----head----*/
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+
+
+.logo {
+    color: transparent;
+    font-weight: 1000;
+    background-size: contain;
+    background: url(txt2.jpg);
+    background-clip: text;
+    -webkit-background-clip: text;
+    font-family: cambria;
+    font-size: 2em;
+}
+
+.navigation a {
+    position: relative;
+    font-size: 1.1em;
+    color: black;
+    text-decoration: none;
+    font-weight: 800;
+    margin-left: 40px;
+}
+/*
+
+.navigation a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background: purple;
+    border-radius: 5px;
+    left: 0;
+    bottom: -6px;
+    transform: scaleX(0);
+    transition: transform .5s;
+    transform-origin: right;
+}
+
+.navigation a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+*/
+
+.navigation a:hover {
+    color: green;
+}
+
+/*----head----*/

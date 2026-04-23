@@ -1,0 +1,198 @@
+body{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: url(bg1.png);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+.login-container{
+    width: 400px;
+    height: 400px;
+    justify-content: space-between;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    box-shadow: 0 0 20px inset rgb(175, 6, 175);
+    margin-top: 150px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    font-size: large;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input{
+    padding: 8px;
+    margin: 0 0 30px 65px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 250px;
+}
+
+button{
+    padding: 10px;
+    width: 50%;
+    margin: 0 0 0 95px;
+    background: #e09b1aee;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #0e5f96e8 ;
+}
+
+a {
+    text-decoration: wavy;
+    color: rgb(5, 172, 5);
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: aqua;
+}
+
+h2 {
+    font-size: 30px;
+    color: #ea00ff;
+}
+
+/*----Header----*/
+.header {
+    position: fixed;
+    top: 0;left: 0;right: 0;
+    background: rgba(207, 156, 28, 0.774);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, .1);
+    padding: 0px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+.header .logo {
+    font-weight: bolder;
+    color: transparent;
+    background: url(txtbg.jpg);
+    background-clip: text;
+    -webkit-background-clip: text;
+    background-position: top;
+    font-size: 2rem;
+}
+
+.header .logo:hover {
+    font-size: 2.1em;
+    cursor: pointer;
+    transition: 0.5s;
+    color: transparent;
+    background: url(1.jpg);
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+.header .navbar ul {
+    list-style: none;
+}
+
+.header .navbar ul li {
+    position:relative;
+    float: left;
+}
+
+.header .navbar ul li a {
+    font-size: 20px;
+    padding: 20px;
+    color: white;
+    display: block;
+}
+
+.header .navbar ul li a:hover {
+    background: goldenrod;
+    color: whitesmoke;
+}
+
+.header .navbar ul li ul {
+    position: absolute;
+    left: 0;
+    width: 200px;
+    background: goldenrod;
+    color: whitesmoke;
+    display: none;
+}
+
+.header .navbar ul li ul li {
+    width: 100%;
+    border-top: 1px solid rgba(207, 156, 28, 0.774);
+}
+
+
+.header .navbar ul li:focus-within >ul,
+.header .navbar ul li:hover >ul{
+    display: initial;
+}
+
+#menu-bar {
+    display: none;
+}
+
+.header label {
+    font-size: 20px;
+    color: whitesmoke;
+    display: none;
+    cursor: pointer;
+}
+/*----Header Ends----*/
+
+
+@media(max-width:991px) {
+    .header {
+        padding: 20px;
+    }
+
+    .header label {
+        display: initial;
+    }
+
+    .header .navbar {
+        position: absolute;
+        top: 100%; left: 0; right: 0;
+        background: rgba(207, 156, 28, 0.774);
+        border-top: 1px solid rgba(0, 0, 0, .1);
+        display: none;
+    }
+
+    .header .navbar ul li {
+        width: 100%;
+    }    
+
+    .header .navbar ul li ul {
+        position: relative;
+        width: 100%;
+    }
+
+    .header .navbar ul li ul li {
+        background: rgba(207, 156, 28, 0.774);
+    }
+
+    #menu-bar:checked ~ .navbar{
+        display: initial;
+    }
+}
+
+

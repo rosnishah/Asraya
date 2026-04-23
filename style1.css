@@ -1,0 +1,120 @@
+
+html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    transition: 1s ease all;
+}
+
+body {
+   /* background: url('aa.jpg'); */
+    width: 100%;
+    background: black;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    background-attachment: fixed;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: goldenrod;
+}
+
+/*----Logo----*/
+.logo {
+    font-size: 2em;
+    color: transparent;
+    background: url(txt3.jpg);
+    background-clip: text;
+    -webkit-background-clip: text;
+    margin-left: 10px;
+    margin: 0;
+}
+.logo:hover {
+    font-size: 2.1em;
+    cursor: pointer;
+    transition: 0.5s;
+    color: transparent;
+    background: url(1.jpg);
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+/*----Logo----*/
+
+/*----HEADER----*/
+.header{
+    position: fixed;
+    background: rgb(41, 7, 7);
+    width: 100%;
+    top: 0;
+    left: 0;
+    align-items: center;
+    z-index: 99;
+    padding: 0;
+}
+
+.navbar.flex_space {
+    display: flex;
+    justify-content: space-between;
+}
+.navbar a {
+    font-size: 1.1em;
+    color: rgb(238, 236, 236);
+    text-decoration: none;
+    font-weight: 400;
+    padding: 20px;
+}
+
+.navbar a select {
+    width: 100px;
+    height: 30px;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 500;
+    font-size: 15px;
+    border-radius: 20px;
+    text-shadow: 0 0 2px green;
+}
+
+.btn {
+    margin: 10px 15px;
+    cursor: pointer;
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    background: black;
+    margin-right: 30px;
+    box-shadow: 0 0 7px inset whitesmoke;
+    padding: 0px;
+}
+
+ .btn a {
+    font-family: serif;
+    text-decoration: none;
+    font-weight: 300;
+    color: goldenrod;
+    padding: 10px;
+}
+
+header .btn:hover {
+    background: rgba(70, 17, 17, 0.808);
+    color: green;
+    box-shadow: 0 0 7px whitesmoke;
+    letter-spacing: .5;
+}
+
+ h1 {
+    margin: 0px;
+    color: transparent;
+    background: url(txt1.jpg);
+    background-clip: text;
+    -webkit-background-clip: text;
+    padding-top: 0px;
+    font-size: 25px;
+}
+
+/*----HEADER----*/  
+
+/*----Home----*/
+.home header {
+    margin: 15% 0 5% 0;
+}
+/*----Home----*/

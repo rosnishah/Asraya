@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .dropbtn{
+            background-color: green;
+            color: aliceblue;
+            padding: 16px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.5 ease-in-out;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+            transition: all 0.5 ease-in-out;
+        }
+
+        .dropdown-container {
+            display: none;
+            position: absolute;
+            background: #9c802296;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+            transition: all 0.5 ease-in-out;
+        }
+
+        .dropdown-container a {
+            color: #000;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            transition: all 0.5 ease-in-out;
+        }
+
+        .dropdown-container a:hover {
+            background-color: whitesmoke;
+        }
+
+        .dropdown:hover .dropdown-container {
+            display: block;
+
+        }
+
+        .dropdown:hover .dropbtn {
+            background: goldenrod;
+        }
+
+
+        
+
+    </style>
+</head>
+<body>
+    <div class="dropdown">
+        <button class="dropbtn">
+            Services
+        </button>
+        <div class="dropdown-container">
+            <a href="#">Home</a>
+            <a href="#">Home</a>
+            <a href="#">Home</a>
+            <a href="#">Home</a>
+        </div>
+    </div>
+</body>
+</html>
